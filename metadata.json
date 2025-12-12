@@ -1,0 +1,5 @@
+{
+  "name": "DocuMeet AI",
+  "description": "Upload documents to generate meeting agendas and chat with your content using Gemini AI.",
+  "requestFramePermissions": []
+}
